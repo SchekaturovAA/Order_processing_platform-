@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+db.sqlite3
+media/
+
+# IDE
+.idea/
+.vscode/
+
+# Docker
+.docker/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
